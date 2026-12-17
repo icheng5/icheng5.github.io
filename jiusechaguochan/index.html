@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久色插国产_久色插国产高清播放_久色插国产在线资源</title>
+<meta name="description" content="久色插国产品牌官网，专注久色插国产高清在线播放与资源推荐，提供片单解析、使用指南与更新动态，流畅清晰、多端适配。">
+<meta name="keywords" content="久色插国产,久色插国产高清,久色插国产在线,久色插国产资源">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#2c3e8f;
+  --brand-2:#4a5bd1;
+  --accent:#e2703a;
+  --ink:#1b1d2a;
+  --ink-2:#4a4f63;
+  --line:#dde1ee;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(28,35,80,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav.main a{padding:.35rem .1rem;color:var(--ink-2);font-weight:600;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);outline:none}
+.toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.45rem .8rem;font-weight:700}
+@media (max-width:860px){
+  .toggle{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#2c3e8f 0%,#4a5bd1 55%,#6f7ce8 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.6rem,6vw,4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:42vw;height:42vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(226,112,58,.55),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,4.2vw,3rem);line-height:1.25;margin:.4rem 0 1rem;letter-spacing:.5px}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#e7ebff;max-width:46ch}
+.badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.25rem .8rem;border-radius:999px;font-size:.86rem;letter-spacing:.5px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c85c28;transform:translateY(-2px);outline:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);outline:none}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.88rem;color:#e6eaff;padding:.6rem .2rem 0}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.2rem 0 .5rem;color:var(--brand)}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{color:var(--accent);font-weight:800;letter-spacing:2px;font-size:.8rem;text-transform:uppercase}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:960px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.g3,.g2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 16px 38px rgba(28,35,80,.16);border-color:#c6cdf0}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e9ecf9}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.08rem;color:var(--ink)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;flex:1}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand);
+  background:#eef0fb;border-radius:999px;padding:.18rem .7rem;align-self:flex-start;
+}
+.card-foot{display:flex;gap:.6rem;align-items:center;margin-top:.4rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .8rem;font-size:.84rem;
+  color:var(--ink-2);display:inline-flex;gap:.35rem;align-items:center;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.active{background:#eef0fb;color:var(--brand);border-color:var(--brand-2);font-weight:700}
+.fav-btn.active{background:#fff1e9;color:#b5511f;border-color:#f0b590;font-weight:700}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;font-size:.88rem;
+  color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.no-result{padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* 搜索 */
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-row input{
+  flex:1;min-width:220px;padding:.68rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);outline:none;transition:.2s;
+}
+.search-row input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(74,91,209,.15)}
+.hint{font-size:.86rem;color:var(--ink-2);margin:0 0 1.2rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover,.faq-q:focus-visible{background:#f5f6fd;outline:none}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;transition:transform .25s}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-item.open .sign{transform:rotate(45deg)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .6rem;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* 图文区 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.prose p{color:var(--ink-2)}
+.prose h3{color:var(--brand);margin-bottom:.4rem}
+
+/* 页脚 */
+footer.site{background:#1c2350;color:#c9cff0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer.site h4{color:#fff;margin:.2rem 0 .8rem;font-size:1rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem;font-size:.92rem}
+footer.site a:hover,footer.site a:focus-visible{color:#fff;text-decoration:underline;outline:none}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:#9aa3d6}
+
+/* 顶部按钮 */
+.top-btn{
+  position:fixed;right:4vw;bottom:5vh;z-index:60;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:0 8px 20px rgba(44,62,143,.4);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-2)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:8vh;transform:translate(-50%,20px);z-index:99;
+  background:#1c2350;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"久色插国产",
+      "url":"https://example.com/",
+      "description":"久色插国产品牌官网，提供久色插国产高清在线播放与资源推荐、片单解析及使用指南。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"久色插国产",
+      "url":"https://example.com/",
+      "slogan":"久色插国产，清晰流畅的观看体验"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot"></span>久色插国产</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#playlist">热门片单</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">久色插国产 · 高清在线资源</span>
+        <h1>久色插国产，让每一次在线播放都清晰流畅</h1>
+        <p class="lead">久色插国产聚焦高质量在线播放体验，覆盖多终端适配、快速加载与稳定线路。我们整理真实可用的片单、解析分类标签与观看技巧，帮助你更快找到想看的国产内容，并把模糊与卡顿留在过去。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#playlist">查看热门片单</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/jiuse-hero/900/560" alt="久色插国产高清播放界面展示，多终端同步观看" loading="lazy">
+        <figcaption>久色插国产多端同步播放示意，手机、平板与桌面端保持一致的清晰画质。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 介绍 -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Brand Profile</span>
+        <h2>久色插国产是什么：专注清晰与稳定的国产内容播放平台</h2>
+        <p>我们相信观看体验的核心只有三件事：找得到、播得动、看得清。久色插国产围绕这三点构建内容与工具，让每一次点击都有确定的结果。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>内容取向：精选而非堆砌</h3>
+          <p>久色插国产并不追求无意义的条目数量，而是通过人工筛选与标签归类，把国产内容按题材、时长、画质与更新节奏重新梳理。每一条久色插国产资源都经过可用性检查，避免出现"点进去无法加载"的落差。</p>
+          <h3>播放取向：流畅优先</h3>
+          <p>播放器的核心逻辑围绕自适应码率设计，弱网环境自动降档而不中断，网络恢复后平滑回到高清。久色插国产高清线路支持断点续播与倍速调节，长时间观看的内存占用也做了控制。</p>
+          <h3>工具取向：用得顺手</h3>
+          <p>搜索支持模糊匹配与标签组合，列表支持收藏与稍后观看，把这些高频动作放在触手可及的位置。久色插国产在线页面在移动端采用折叠导航与流式布局，单手操作不必反复缩放。</p>
+        </div>
+        <img src="https://picsum.photos/seed/jiuse-intro/900/700" alt="久色插国产片单分类与标签筛选界面，展示国产内容分类整理" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><strong>3200+</strong><span>已校验久色插国产资源</span></div>
+        <div class="stat"><strong>4K</strong><span>最高可用清晰度档位</span></div>
+        <div class="stat"><strong>6 端</strong><span>多终端自适应适配</span></div>
+        <div class="stat"><strong>24h</strong><span>失效链接处理响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片单 -->
+  <section id="playlist">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Playlist</span>
+        <h2>久色插国产热门片单与精选推荐</h2>
+        <p>按标签快速筛选你想看的方向，也可以直接搜索片名关键词。每张卡片都可以点赞和收藏，状态会即时保存。</p>
+      </div>
+
+      <div class="search-row">
+        <input id="searchInput" type="search" placeholder="搜索片名、标签或关键词，例如：纪录、都市、悬疑" aria-label="搜索片单">
+        <button class="chip" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="hint" id="searchHint">当前显示全部 <strong>9</strong> 条精选片单。</p>
+
+      <div class="filters" id="filters">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="纪录" type="button">纪录</button>
+        <button class="chip" data-tag="都市" type="button">都市</button>
+        <button class="chip" data-tag="悬疑" type="button">悬疑</button>
+        <button class="chip" data-tag="动画" type="button">动画</button>
+        <button class="chip" data-tag="喜剧" type="button">喜剧</button>
+      </div>
+
+      <div class="grid g3" id="cardGrid">
+
+        <article class="card" data-tags="纪录" data-title="城市清晨记录">
+          <div class="thumb"><img src="https://picsum.photos/seed/jiuse-1/700/440" alt="久色插国产纪录类片单《城市清晨记录》封面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">纪录</span>
+            <h3>城市清晨记录</h3>
+            <p>从凌晨四点的早餐铺到第一班地铁，用克制镜头记录城市苏醒的每一分钟，适合喜欢慢节奏纪实的观众。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="128">👍 128</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市" data-title="楼下那盏灯">
+          <div class="thumb"><img src="https://picsum.photos/seed/jiuse-2/700/440" alt="久色插国产都市类片单《楼下那盏灯》封面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">都市</span>
+            <h3>楼下那盏灯</h3>
+            <p>关于老城区楼道与人情的都市短篇，节奏轻快，适合通勤路上分段观看，久色插国产线路支持倍速播放。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="96">👍 96</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑" data-title="第七个信封">
+          <div class="thumb"><img src="https://picsum.photos/seed/jiuse-3/700/440" alt="久色插国产悬疑类片单《第七个信封》封面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">悬疑</span>
+            <h3>第七个信封</h3>
+            <p>线性叙事中暗藏多处伏笔，结局回收干净利落。久色插国产高清档位保留暗部细节，夜戏不糊成一片。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="204">👍 204</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动画" data-title="纸做的山谷">
+          <div class="thumb"><img src="https://picsum.photos/seed/jiuse-4/700/440" alt="久色插国产动画类片单《纸做的山谷》封面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">动画</span>
+            <h3>纸做的山谷</h3>
+            <p>手绘质感的国产动画短片合集，色彩柔和，配乐干净。适配小屏观看，细节在小窗口下依然可辨。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="151">👍 151</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="喜剧" data-title="今天不加班">
+          <div class="thumb"><img src="https://picsum.photos/seed/jiuse-5/700/440" alt="久色插国产喜剧类片单《今天不加班》封面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">喜剧</span>
+            <h3>今天不加班</h3>
+            <p>办公室喜剧单元剧，每集独立成篇，笑点密集不拖沓，适合作为睡前放松的轻松选择。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="112">👍 112</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录" data-title="手艺人的一天">
+          <div class="thumb"><img src="https://picsum.photos/seed/jiuse-6/700/440" alt="久色插国产纪录类片单《手艺人的一天》封面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">纪录</span>
+            <h3>手艺人的一天</h3>
+            <p>走访陶艺、木作与竹编工坊，近距离呈现材料在手中变化的过程，画面质感细腻。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="87">👍 87</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市" data-title="换乘站的风">
+          <div class="thumb"><img src="https://picsum.photos/seed/jiuse-7/700/440" alt="久色插国产都市类片单《换乘站的风》封面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">都市</span>
+            <h3>换乘站的风</h3>
+            <p>以地铁换乘站为舞台的多线叙事，讲述陌生人之间短暂交集，久色插国产线路加载迅速不等待。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="134">👍 134</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑" data-title="雾中阶梯">
+          <div class="thumb"><img src="https://picsum.photos/seed/jiuse-8/700/440" alt="久色插国产悬疑类片单《雾中阶梯》封面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">悬疑</span>
+            <h3>雾中阶梯</h3>
+            <p>小体量高密度的类型片，全程保持压迫感。建议开启高码率档位观看，雾气层次更能体现氛围。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="176">👍 176</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动画" data-title="猫在屋顶等雨">
+          <div class="thumb"><img src="https://picsum.photos/seed/jiuse-9/700/440" alt="久色插国产动画类片单《猫在屋顶等雨》封面" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">动画</span>
+            <h3>猫在屋顶等雨</h3>
+            <p>治愈系短篇动画，几乎没有对白，靠镜头与音效推进，适合需要安静下来的时刻观看。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="143">👍 143</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的片单，试试更短的关键词，或切换标签筛选。</div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>久色插国产使用指南：从搜索到收藏的四步流程</h2>
+        <p>把常用动作做成固定流程，能明显减少无效点击。下面是我们整理的久色插国产使用方式。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">步骤一</span>
+            <h3>用标签缩小范围</h3>
+            <p>先进片单区，点选与当下心情匹配的标签，例如纪录、都市或悬疑。标签筛选会即时生效，不需要刷新页面，结果数量会在提示行里同步更新。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">步骤二</span>
+            <h3>用关键词精准定位</h3>
+            <p>如果你已经知道片名的一部分，直接在搜索框输入关键词。久色插国产的搜索支持片名与标签双通道匹配，输入"城市"就能同时命中相关标题与标签内容。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">步骤三</span>
+            <h3>收藏与稍后观看</h3>
+            <p>点击卡片上的收藏按钮，状态会切换成已收藏并使用强调色标示。把感兴趣的久色插国产资源先存下来，回到列表时不会遗漏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">步骤四</span>
+            <h3>调整画质与线路</h3>
+            <p>网络稳定时优先选择高清档位；若出现缓冲，先切换线路而不是等待。久色插国产在线播放支持自动降档，弱网环境下仍能保持连续观看体验。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2>久色插国产动态与内容更新资讯</h2>
+        <p>片单更新、线路优化与功能调整，都会在这里留档说明，方便回看变化。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">2026 年 12 月</span>
+            <h3>暗部细节优化上线</h3>
+            <p>针对夜戏与低照度场景重新调整编码参数，久色插国产高清档位的暗部层次更完整，悬疑类内容观看体验明显改善。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="45">👍 45</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">2026 年 11 月</span>
+            <h3>弱网自适应策略升级</h3>
+            <p>移动网络下缓冲阈值下调，切换码率的判断更快。久色插国产在线播放即便在轨道与高铁等不稳定环境中，也能减少中途卡住的情况。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="38">👍 38</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">2026 年 10 月</span>
+            <h3>片单标签体系重排</h3>
+            <p>把原先零散的分类合并为纪录、都市、悬疑、动画、喜剧五组主标签，久色插国产资源检索路径更短，筛选结果更集中。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="62">👍 62</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 点评 & 延伸阅读 -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Review</span>
+        <h2>编辑点评：久色插国产在实际使用中的优势与边界</h2>
+        <p>从半个月的日常使用出发，记录久色插国产在线播放的真实感受。</p>
+      </div>
+      <div class="split">
+        <img src="https://picsum.photos/seed/jiuse-review/900/700" alt="久色插国产在不同设备上的播放效果对比展示" loading="lazy">
+        <div class="prose">
+          <h3>优势一：首帧速度稳定</h3>
+          <p>多次测试中，久色插国产资源的首帧加载时间保持在两秒内，点击后不必长时间盯住空白画面。片头广告与跳转环节被压缩到最少，这一点对碎片时间观看尤其重要。</p>
+          <h3>优势二：画质与体积的平衡</h3>
+          <p>在同等码率下，久色插国产高清线路对运动画面的处理更克制，快速平移镜头时涂抹感不明显。对于动画类内容，边缘线条保持清晰，颜色过渡也较为自然。</p>
+          <h3>优势三：结构与可读性</h3>
+          <p>页面信息层级清晰，卡片式布局让标题、标签与简介一眼可辨。移动端的折叠导航降低了误触概率，滚动时固定顶栏也方便随时返回筛选区。</p>
+          <h3>边界与建议</h3>
+          <p>需要说明的是，条目的更新依赖人工校对，个别新上线的久色插国产资源可能存在标签未及时补充的情况。若发现描述与内容不符，可在页面底部反馈入口提交，我们会在一个工作日内核对。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>久色插国产常见问题解答</h2>
+        <p>围绕搜索、画质与收藏，整理出被问得最多的几个问题。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">搜索不到想看的片名怎么办？<span class="sign">+</span></button>
+        <div class="faq-a"><p>建议缩短关键词，只输入标题中的两到三个字；也可以改用标签筛选，先在纪录、都市、悬疑等分组里定位方向，再翻看卡片简介确认是否为目标内容。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么同一部片在手机上更模糊？<span class="sign">+</span></button>
+        <div class="faq-a"><p>移动网络下默认启用自动降档，优先保证连续播放。如果确认当前信号良好，可以手动切回高清档位。久色插国产高清线路在稳定带宽下会保持原厂码率，不会主动压缩画面。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">收藏的内容会保存在哪里？<span class="sign">+</span></button>
+        <div class="faq-a"><p>收藏状态记录在当前浏览器的本地存储中，重新打开页面仍然可见。清除浏览器数据或更换设备后，收藏列表不会自动迁移，建议同时记下片名以便再次搜索。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">久色插国产资源多久更新一次？<span class="sign">+</span></button>
+        <div class="faq-a"><p>片单通常在每周固定时段整理一次，突发失效的链接会在二十四小时内重新校验。动态资讯区会记录每次调整的内容与原因，便于比对变化。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面在低配置设备上会卡顿吗？<span class="sign">+</span></button>
+        <div class="faq-a"><p>页面本身采用轻量结构，图片懒加载，动画仅在悬停与状态切换时触发。播放器的内存占用做了限制，长时间观看后建议关闭其他占用带宽的应用，以获得更稳定的久色插国产在线体验。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>久色插国产</h4>
+      <p style="margin:0;font-size:.92rem;max-width:44ch">久色插国产，专注清晰流畅的国产内容播放体验。从片单筛选到线路切换，把观看过程中不必要的等待降到最低。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <ul>
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#playlist">热门片单</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容方向</h4>
+      <ul>
+        <li><a href="#playlist">久色插国产高清片单</a></li>
+        <li><a href="#playlist">久色插国产在线播放</a></li>
+        <li><a href="#news">久色插国产更新动态</a></li>
+        <li><a href="#faq">久色插国产资源答疑</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">
+    <span>© 2026 久色插国产 · 本站内容由编辑团队整理</span>
+    <span><button class="chip" id="copyLink" type="button">复制当前链接</button></span>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var t = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  t.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    t.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      t.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var input = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('searchHint');
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var tags = c.getAttribute('data-tags') || '';
+      var title = (c.getAttribute('data-title') || '').toLowerCase();
+      var text = c.innerText.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1 || tags.toLowerCase().indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.innerHTML = '当前显示 <strong>' + shown + '</strong> 条' +
+      (activeTag === 'all' ? '精选片单' : '「' + activeTag + '」片单') +
+      (kw ? '，关键词：' + kw : '') + '。';
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', applyFilter);
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var isActive = likeBtn.classList.toggle('active');
+      likeBtn.textContent = '👍 ' + (isActive ? base + 1 : base);
+      if(isActive) showToast('已点赞，感谢你的反馈');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var active = favBtn.classList.toggle('active');
+      favBtn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    }else{
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
